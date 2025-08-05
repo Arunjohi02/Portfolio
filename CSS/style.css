@@ -1,0 +1,125 @@
+@media only screen and (max-width:1011px) {
+    /* #info {
+        position: relative;
+        top: 80vh;
+        left: -30vw;
+    } */
+
+    .details-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    footer{
+        position: relative;
+        top: 80vh;
+        display: flex;
+        flex-direction: column;
+    }
+    #foote{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+}
+
+.details-container {
+    display: flex;
+    gap: 5px;
+}
+
+.img:hover{
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+    transform: scaleX(1.02);
+}
+#text{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight:bolder;
+    font-variant: normal;
+    color: rgb(255, 0, 0);
+    margin-left: 10px;
+    white-space: nowrap;
+    overflow:hidden;
+    border-right: 1px solid rgba(255, 0, 0, 0.658);
+    width:250px;
+    animation: type 3s steps(10) infinite alternate-reverse, blink 0.9s infinite alternate;
+}
+@keyframes type{
+    from{
+        width:0;
+    }
+
+}
+@keyframes blink{
+    /* 0%{
+        width:0;
+    } */
+    50%{
+        border-color: transparent;
+        border-right: 5px solid green;
+    }
+}
+
+
+.angel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.orenge{
+    background-color: orange;
+    width: 90px;
+    height: 95px;
+    border-radius: 50%;
+}
+.red{
+    background-color: red;
+    width: 90px;
+    height: 95px;
+    border-radius: 50%;
+}
+.color-info{
+    display: flex;
+    gap: 10px;
+}
+
+.skyblue{
+    background-color: skyblue;
+    width: 90px;
+    height: 95px;
+    border-radius: 50%;
+}
+.orenge:hover{
+    background-color: white;
+    /* border: .01px solid gray; */
+    box-shadow: 1px 2px 15px 3px orange;
+}
+.skyblue:hover{
+    background-color: white;
+    box-shadow: 1px 2px 15px 3px skyblue;
+}
+.red:hover{
+    background-color: white;
+    box-shadow: 1px 2px 15px 3px red;
+}
+#infor{
+    color: black;
+    text-decoration: none;
+    margin-top: 6vh;
+}
+#infor:hover{
+    color: rgba(16, 13, 13, 0.849);
+}
+
+footer{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.688);
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
